@@ -1,0 +1,8 @@
+# Python 3.10+
+# No external dependencies required.
+# Built using:
+# - socket
+# - threading
+# - tkinter
+# - ipaddress
+# - datetime
